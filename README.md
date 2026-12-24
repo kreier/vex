@@ -1,5 +1,7 @@
 # VEX History
 
+![GitHub Release](https://img.shields.io/github/v/release/kreier/vex)
+
 This repository started in September 2021 to document the virtual skills of team 76209 at SSIS, since all teaching was done online due to the ongoing Covid-19 pandemic. Until the end of 2022 no team was allowed to travel, so even a year later we could not visit Taipei for the Signature Event. But by summer 2023 all restrictions were virtually gone, so this repository turned into a little history of VEX at SSIS and in Vietnam. For season 2024-2025 High Stakes there are 4 teams to represent Vietnam at the V5RC World Championship in Dallas, like the year before. Here is a list:
 
 - 2025 [High Stakes](https://vex-ssis.github.io/2025/)
